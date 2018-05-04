@@ -1,0 +1,7 @@
+* [Übung 1 | Formen](Übung-1-|-Formen)
+* [Übung 2 | Variablen](Übung-2-|-Variablen)
+* [Übung 3 | Wiederholung](Übung-3-|-Wiederholung)
+* [Übung 4 | Zufall](Übung-4-|-Zufall)
+* [Übung 5 | Arrays](Übung-5-|-Arrays)
+* [Übung 6 | Text](Übung-6-|-Text)
+* [Übung 7 | Bilder](Übung-7-|-Bilder)
