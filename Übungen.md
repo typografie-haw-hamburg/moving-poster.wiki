@@ -5,5 +5,5 @@
 * [Übung 5 | Zufall](Übung-5-|-Zufall)
 * [Übung 6 | Loop](Übung-6-|-Loop)
 * [Übung 7 | Text](Übung-7-|-Text)
-* [Übung 8 | Array](Übung-7-|-Array)
-* [Übung 9 | Object](Übung-7-|-Object)
+* [Übung 8 | Array](Übung-8-|-Array)
+* [Übung 9 | Object](Übung-9-|-Object)
