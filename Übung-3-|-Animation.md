@@ -1,8 +1,5 @@
-### Ü 3.1 b.minus
-Schreibt ein Skript, das auf eurer Seite in regelmäßigen Abständen zehn Rechtecke neben- oder untereinander zeichnet. Die Rechtecke sollen die Form eines Minuszeichen haben.
-
-### Ü 3.2 b.minusMinus
-Erstellt ein Raster aus Minuszeichen. Die Anzahl der Zeilen und Spalten ist euch überlassen.
+### Ü 3.1 yourMoonLanding
+Ein kleiner Schritt für p5.js, ein großer Schritt für eure coding-skills: erweitert das Skript, das wir gerade zusammen geschrieben haben so, dass ihr ein paint-Programm habt!
 
 <br>
 
@@ -10,17 +7,19 @@ Erstellt ein Raster aus Minuszeichen. Die Anzahl der Zeilen und Spalten ist euch
 
 ### Ü 3.1
 ```js
-LIEBE DORO,
-HIER BITTE DEN CODE EINFÜGEN UND OBEN DIE ÜBUNGSTITEL UND -BESCHREIBUNGEN ANPASSEN.
-VIELEN DANK! :)
+var dia = 50;
+
+function setup() {
+  createCanvas(600, 400);
+  background(255, 230, 205);
+}
+
+function draw() {
+  noStroke();
+  ellipse(mouseX, mouseY, dia);
+}
 ```
 
-### Ü 3.2
-```js
-LIEBE DORO,
-HIER BITTE DEN CODE EINFÜGEN UND OBEN DIE ÜBUNGSTITEL UND -BESCHREIBUNGEN ANPASSEN.
-VIELEN DANK! :)
-```
 
 <br>
 
