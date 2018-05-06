@@ -1,8 +1,8 @@
-### Ü 5.1 b.array
-Deklariert in einem Skript drei verschiedene Farben und speichert diese in einem Array.
+### Ü 5.1 yourColoredCircles
+Schreibt ein Skript, in dem Kreise gezeichnet werden. Durch einen Mausklick werden die Kreise in einer anderen, zufällig ausgewürfelten Farbe gezeichnet.
 
-### Ü 5.2 b.stripes
-Ladet euch folgendes Script herunter:
+### Ü 5.2 yourColoredMappedCircles
+Erweitert euer Skript nun so, dass die Größe der Kreise, die gezeichnet werden, von der Mausposition abhängt.
 
 <br>
 
@@ -10,17 +10,47 @@ Ladet euch folgendes Script herunter:
 
 ### Ü 5.1
 ```js
-LIEBE DORO,
-HIER BITTE DEN CODE EINFÜGEN UND OBEN DIE ÜBUNGSTITEL UND -BESCHREIBUNGEN ANPASSEN.
-VIELEN DANK! :)
+var dia = 30;
+
+function setup() {
+  createCanvas(600, 400);
+}
+
+function draw() {
+  xRandom = random(width);
+  yRandom = random(height);
+
+  ellipse(xRandom, yRandom, dia);
+}
+
+function mousePressed() {
+  fill(random(255), random(255), random(255));
+}
 ```
 
 ### Ü 5.2
 ```js
-LIEBE DORO,
-HIER BITTE DEN CODE EINFÜGEN UND OBEN DIE ÜBUNGSTITEL UND -BESCHREIBUNGEN ANPASSEN.
-VIELEN DANK! :)
+var dia;
+
+function setup() {
+  createCanvas(600, 400);
+}
+
+function draw() {
+  xRandom = random(width);
+  yRandom = random(height);
+
+  dia = map(mouseX, 0, width, 5, 60);
+
+  ellipse(xRandom, yRandom, dia)
+}
+
+function mousePressed() {
+  fill(random(255), random(255), random(255));
+}
 ```
+
+
 
 <br>
 
