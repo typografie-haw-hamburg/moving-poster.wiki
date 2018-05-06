@@ -1,25 +1,55 @@
-### Ü 6.1 b.load
-Ladet mit basil.js einen Text, den ihr mitgebracht habe in euer Dokument. Dieser muss davor im Ordner `data` liegen. Platziert ihn nach eurer Lust und Laune in dem Dokument und richtet ihn mit der Funktion `b.textAlign()`. Was in die Klammer muss (und kann), findet ihr natürlich in der reference von basil.js. Blocksatz oder Flattersatz – nehmt, was ihr wollt.
+### Ü 6.1 yourHypnose
+for for for...for you! Schreibt einen for-Loop, der 15 Kreise mit schwarzer, dicker Kontur übereinander in die Mitte eurer Seite zeichnet. Die Kreise sollen nicht gleich groß sein, sondern mit jeder Wiederholung größer (oder kleiner) werden. Startet heirbei mit einem Radius, der nicht allzu groß (oder klein) ist. Am Ende sollen die Abstände der Kreise zueinander in etwa so dick wie die Kontur der Kreise sein, sodass ein regelmäßiger Wechsel zwischen schwarz und weiß entsteht. 
 
-### Ü 6.2 b.select
-Wählt nun den Text mit dem Auswahlwerkzeug aus und schreibt ein neues Skript, das den ausgewählten Textrahmen erkennt und in einer Variable speichert. Lasst euch in der Konsole oder mit `alert()` die Anzahl der Wörter ausgeben.
-
+### Ü 6.2 yourMoiré
+Erweitert nun euer Skript mit einem zweiten for-loop, der die selben Kreise an eure cursor-Spitze über die schon bestehenden Kreise zeichnet. Ein kleiner Tip: die Kreise brauchen nicht unbedingt eine Füllung!
+Wenn ihr das geschafft habt, bitte nicht verrückt werden! Es ist nur ein Moiré!
 <br>
 
 ## Lösungen
 
 ### Ü 6.1
 ```js
-LIEBE DORO,
-HIER BITTE DEN CODE EINFÜGEN UND OBEN DIE ÜBUNGSTITEL UND -BESCHREIBUNGEN ANPASSEN.
-VIELEN DANK! :)
+var circles = 15;
+
+function setup() {
+  createCanvas(600, 400);
+  noFill();
+  stroke(0);
+  strokeWeight(6);
+
+  for(var i = 0; i < circles; i++) {
+    ellipse(width/2, height/2, 20 + i*20);
+  }
+}
+
+function draw() {
+}
 ```
 
 ### Ü 6.2
 ```js
-LIEBE DORO,
-HIER BITTE DEN CODE EINFÜGEN UND OBEN DIE ÜBUNGSTITEL UND -BESCHREIBUNGEN ANPASSEN.
-VIELEN DANK! :)
+var circles = 15;
+
+function setup() {
+  createCanvas(600, 400);
+  noFill();
+  stroke(0);
+  strokeWeight(6);
+  noCursor();
+}
+
+function draw() {
+  background(255);
+
+  for(var i = 0; i < circles; i++) {
+    ellipse(width/2, height/2, 20 + i*20);
+  }
+
+  for(var i = 0; i < circles; i++) {
+    ellipse(mouseX, mouseY, 20 + i*20);
+  }
+}
 ```
 
 <br>
