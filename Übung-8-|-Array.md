@@ -1,8 +1,5 @@
-### Ü 8.1 b.load
-Ladet mit basil.js einen Text, den ihr mitgebracht habe in euer Dokument. Dieser muss davor im Ordner `data` liegen. Platziert ihn nach eurer Lust und Laune in dem Dokument und richtet ihn mit der Funktion `b.textAlign()`. Was in die Klammer muss (und kann), findet ihr natürlich in der reference von basil.js. Blocksatz oder Flattersatz – nehmt, was ihr wollt.
-
-### Ü 8.2 b.select
-Wählt nun den Text mit dem Auswahlwerkzeug aus und schreibt ein neues Skript, das den ausgewählten Textrahmen erkennt und in einer Variable speichert. Lasst euch in der Konsole oder mit `alert()` die Anzahl der Wörter ausgeben.
+### Ü 8.1 yourColoredNames
+Öffnet das Skript, in dem ein Name aus dem Array zufällig ausgewählt und auf der Seite geschrieben wird (B 8.3.1). Erweitet das Skript mit einem Array, in dem ihr fünf unterschiedliche Farben speichert. Der zufällige Name soll nun in einer dieser fünf Farben geschrieben werden. Welche es ist, bleibt auch wieder dem Zufall überlassen.
 
 <br>
 
@@ -10,17 +7,27 @@ Wählt nun den Text mit dem Auswahlwerkzeug aus und schreibt ein neues Skript, d
 
 ### Ü 8.1
 ```js
-LIEBE DORO,
-HIER BITTE DEN CODE EINFÜGEN UND OBEN DIE ÜBUNGSTITEL UND -BESCHREIBUNGEN ANPASSEN.
-VIELEN DANK! :)
+var names = ["Timo", "Doro", "Tiro", "Domo", "Doti", "Tido"];
+
+function setup() {
+  createCanvas(600,400);
+
+  var red = color(255, 0, 0);
+  var green = color(0, 255, 0);
+  var blue = color(0, 0, 255);
+  var yellow = color(255, 255, 0);
+  var magenta = color(255, 0, 255);
+
+  var colors = [red, green, blue, yellow, magenta];
+
+  fill(random(colors));
+  text(random(names), 100, 100);
+}
+
+function draw() {
+}
 ```
 
-### Ü 8.2
-```js
-LIEBE DORO,
-HIER BITTE DEN CODE EINFÜGEN UND OBEN DIE ÜBUNGSTITEL UND -BESCHREIBUNGEN ANPASSEN.
-VIELEN DANK! :)
-```
 
 <br>
 
