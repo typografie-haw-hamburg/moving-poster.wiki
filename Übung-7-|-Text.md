@@ -23,7 +23,6 @@ function setup() {
   fill(255, 0, 0);
   textFont('Georgia');
 
-
   translate(width/2, height/2);
 
   for(var i = 0; i < 10; i++) {
@@ -54,6 +53,7 @@ function setup() {
 
 function draw() {
   background(255);
+
   translate(width/2, height/2);
 
   var myDegree = map(mouseX, 0, width, 0, 360/step);
