@@ -22,7 +22,6 @@ function setup() {
 
   rect(xOne, yOne, side, side);
   rect(xTwo, yTwo, side*2, side*2);
-
 }
 
 function draw() {
