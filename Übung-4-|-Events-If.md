@@ -111,7 +111,7 @@ function draw() {
   rectMode(CENTER);
   rect(300, 200, 100, 100);
 
-  // surprise surprise
+  // optional: surprise surprise
   if (on) {
     fill(255, 230, 205);
     stroke(255, 170, 125);
