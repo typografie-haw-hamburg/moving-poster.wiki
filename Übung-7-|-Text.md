@@ -1,10 +1,8 @@
-### Ü 7.1 b.thumb
-Schreibt ein Skript, das ein Daumenkino erstellt. Wir haben für euch [drei Bildsequenzen](https://drive.google.com/drive/folders/0By0JaqCWB7y9a3FzVmpsTEdkZk0) hinterlegt, sucht euch eine aus und speichert sie wieder im `data`-Ordner.
+### Ü 7.1 yourText
+Schreibt ein Skript, in dem das selbe Wort zehn mal um die Mitte der Seite gedreht wird. Die Abstände zwischen den Wörtern sollen immer gleich groß sein (zehn Wiederholungen sollen 360 Grad ergeben). 
 
-Für das Daumenkino brauchen wir ein mehrseitiges Dokument. Der Befehl, um eine neue Seite in dem InDesign-Dokument einzufügen, lautet `b.addPage()`. In dem Skript für das Daumenkino verwendet ihr bestimmt einen for-loop. Baut ihr den Befehl `b.addPage()` am Ende des Loops ein, wird eine neue Seite eingefügt – genau, was wir wollen!
-
-### Ü 7.2 b.creative
-Ihr seid wieder an der Reihe! Versucht, mit einem Bild eurer Wahl einen tollen Effekt zu scripten. Wendet dafür wieder `b.transformImage()` an. Ihr könnt es drehen, verzerren, verkleinern, in andere Formen laden, alles ist möglich!
+### Ü 7.2 yourRotatingText
+Nun soll die Gradzahl der Rotation von der Mausposition abhängig sein. Ist der Cursor  links, sieht man nur ein Wort, ist er ganz rechts, sieht man wieder alle zehn Wiederholungen mit gleichen Abständen zwischen einander.
 
 <br>
 
@@ -12,16 +10,59 @@ Ihr seid wieder an der Reihe! Versucht, mit einem Bild eurer Wahl einen tollen E
 
 ### Ü 7.1
 ```js
-LIEBE DORO,
-HIER BITTE DEN CODE EINFÜGEN UND OBEN DIE ÜBUNGSTITEL UND -BESCHREIBUNGEN ANPASSEN.
-VIELEN DANK! :)
+var step = 10;
+
+function setup() {
+  // general settings
+  createCanvas(600,400);
+  background(255, 0, 0, 20);
+  angleMode(DEGREES);
+
+  //text settings
+  textSize(40);
+  fill(255, 0, 0);
+  textFont('Georgia');
+
+
+  translate(width/2, height/2);
+
+  for(var i = 0; i < 10; i++) {
+    rotate(360/step);
+    text("sonne", 100, 0);
+  }
+}
+
+function draw() {
+
+}
 ```
 
 ### Ü 7.2
 ```js
-LIEBE DORO,
-HIER BITTE DEN CODE EINFÜGEN UND OBEN DIE ÜBUNGSTITEL UND -BESCHREIBUNGEN ANPASSEN.
-VIELEN DANK! :)
+var step = 10;
+
+function setup() {
+  // general settings
+  createCanvas(600,400);
+  angleMode(DEGREES);
+
+  //text settings
+  textSize(40);
+  fill(255, 0, 0);
+  textFont('Georgia');
+}
+
+function draw() {
+  background(255);
+  translate(width/2, height/2);
+
+  var myDegree = map(mouseX, 0, width, 0, 360/step);
+
+  for(var i = 0; i < 10; i++) {
+    rotate(myDegree);
+    text("sonne", 100, 0);
+  }
+}
 ```
 
 <br>
