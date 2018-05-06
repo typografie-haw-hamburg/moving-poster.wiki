@@ -1,4 +1,4 @@
-### Ü 1.1 line + line + line = △
+### Ü 1.1 / + \ + _ = △
 Zeichnet ein Dreieck aus drei Linien. Achtet darauf, dass sich die Linien an den Ecken genau treffen.
 
 ### Ü 1.2 OHWEIA
