@@ -12,37 +12,18 @@ Ihr seid wieder an der Reihe! Versucht, mit einem Bild eurer Wahl einen tollen E
 
 ### Ü 7.1
 ```js
-// @includepath "~/Documents/;%USERPROFILE%Documents";
-// @include "basiljs/basil.js";
+LIEBE DORO,
+HIER BITTE DEN CODE EINFÜGEN UND OBEN DIE ÜBUNGSTITEL UND -BESCHREIBUNGEN ANPASSEN.
+VIELEN DANK! :)
+```
 
-function draw() {
-
-  b.clear(b.doc());
-  b.noStroke();
-
-
-  for (var i = 1; i < 10; i++) {
-    var img = b.image("mirror_" + i + ".png", 0, 0);
-
-    var imgWidth = b.itemWidth(img);
-    var imgHeight = b.itemHeight(img);
-
-    var xPos = 0;
-    var yPos = 0;
-
-    var targetWidth = 300;
-    var targetHeight = targetWidth / imgWidth * imgHeight;
-
-    b.transformImage(img, xPos, yPos, targetWidth, targetHeight);
-    b.addPage();
-
-  }
-
-}
-
-b.go();
+### Ü 7.2
+```js
+LIEBE DORO,
+HIER BITTE DEN CODE EINFÜGEN UND OBEN DIE ÜBUNGSTITEL UND -BESCHREIBUNGEN ANPASSEN.
+VIELEN DANK! :)
 ```
 
 <br>
 
-[<<&nbsp;&nbsp;&nbsp;Übung 6 | Loop](Übung-6-|-Loop) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übersicht&nbsp;&nbsp;&nbsp;>>](Übungen)
+[<<&nbsp;&nbsp;&nbsp;Übung 6 | Loop](Übung-6-|-Loop) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 8 | Array&nbsp;&nbsp;&nbsp;>>](Übung-8-|-Array)

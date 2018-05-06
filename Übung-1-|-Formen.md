@@ -10,47 +10,16 @@ Zeichnet ein Dreieck aus drei Linien. Achtet darauf, dass sich die Linien an den
 
 ### Ü 1.1
 ```js
-// @includepath "~/Documents/;%USERPROFILE%Documents";
-// @include "basiljs/basil.js";
-
-function draw() {
-
-  b.noFill();
-  b.clear(b.doc());
-  b.rectMode(b.CENTER);
-
-  // tits
-  b.fill(50);
-  b.rect(100, 100, 30, 30);
-  b.rect(150, 100, 30, 30);
-
-  // nipples
-  b.fill(200);
-  b.rect(100, 100, 5, 5);
-  b.rect(150, 100, 5, 5);
-
-}
-
-b.go();
+LIEBE DORO,
+HIER BITTE DEN CODE EINFÜGEN UND OBEN DIE ÜBUNGSTITEL UND -BESCHREIBUNGEN ANPASSEN.
+VIELEN DANK! :)
 ```
 
 ### Ü 1.2
 ```js
-// @includepath "~/Documents/;%USERPROFILE%Documents";
-// @include "basiljs/basil.js";
-
-function draw() {
-
-  b.clear(b.doc());
-  b.units(b.MM);
-
-  b.line(150, 100, 180, 120);
-  b.line(180, 120, 130, 120);
-  b.line(130, 120, 150, 100);
-
-}
-
-b.go();
+LIEBE DORO,
+HIER BITTE DEN CODE EINFÜGEN UND OBEN DIE ÜBUNGSTITEL UND -BESCHREIBUNGEN ANPASSEN.
+VIELEN DANK! :)
 ```
 <br>
 
