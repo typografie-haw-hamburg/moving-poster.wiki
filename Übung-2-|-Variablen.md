@@ -1,5 +1,5 @@
 ### Ü 2.1 b.doubleRect
-Schreibt ein Skript, das zwei Rechtecke zeichnet. Dabei ist eins doppelt so groß wie das andere.
+Schreibt ein Skript, das zwei Rechtecke zeichnet. Dabei ist eins doppelt so groß wie das andere. Das geht besonders gut, wenn ihr dafür Variablen verwendet.
 
 ### Ü 2.2 b.square
 Schreibt ein Skript, das in der Mitte der Seite ein Quadrat zeichnet.
@@ -10,16 +10,37 @@ Schreibt ein Skript, das in der Mitte der Seite ein Quadrat zeichnet.
 
 ### Ü 2.1
 ```js
-LIEBE DORO,
-HIER BITTE DEN CODE EINFÜGEN UND OBEN DIE ÜBUNGSTITEL UND -BESCHREIBUNGEN ANPASSEN.
-VIELEN DANK! :)
+var xOne = 200;
+var yOne = 100;
+var xTwo = 400;
+var yTwo = 200;
+
+var side = 40;
+
+function setup() {
+  createCanvas(600, 400);
+
+  rect(xOne, yOne, side, side);
+  rect(xTwo, yTwo, side*2, side*2);
+
+}
+
+function draw() {
+}
 ```
 
 ### Ü 2.2
 ```js
-LIEBE DORO,
-HIER BITTE DEN CODE EINFÜGEN UND OBEN DIE ÜBUNGSTITEL UND -BESCHREIBUNGEN ANPASSEN.
-VIELEN DANK! :)
+var side = 40;
+
+function setup() {
+  createCanvas(600, 400);
+
+  rect(width/2, height/2, side, side);
+}
+
+function draw() {
+}
 ```
 
 <br>
