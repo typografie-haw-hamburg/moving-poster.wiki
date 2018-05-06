@@ -1,4 +1,4 @@
-Shortcuts für den Sublime Text 3 Editor
+Shortcuts für den Atom Editor
 
 ## Mehrere Cursor setzen
 Mit <kbd>Cmd</kbd> + <kbd>Click</kbd> lassen sich mehrfache Eingabe-Cursor gleichzeitig setzen, so dass man an mehreren Stellen simultan schreiben kann.
@@ -14,6 +14,7 @@ Hat man eine Fundstelle zu viel ausgewählt, kann man mit <kbd>Cmd</kbd> + <kbd>
 
 ## Textbereiche vertikal markieren
 Mit gedrückter <kbd>alt</kbd>-Taste lassen sich zusammenhängende Textbereiche auch vertikal markieren.
+(Für diese Funktion muss das zusätzliche Package `sublime-style-column-selection` installiert werden (`Atom -> Preferences` aufrufen, dann unter `Install` nach dem Package suchen und es installieren))
 
 ![Textbereiche vertikal markieren](images/Sublime_VerticalSelection.gif)
 
@@ -22,13 +23,8 @@ Mit <kbd>Cmd</kbd> + <kbd>Ctrl</kbd> + <kbd>↑</kbd> bzw. <kbd>Cmd</kbd> + <kbd
 
 ![Zeilen verschieben](images/Sublime_MoveLines.gif)
 
-## Textauswahl verschieben
-Text kann in Sublime auch einfach markiert und per Drag & Drop verschoben werden.
-
-![Markierten Text per Drag & Drop verschieben](images/Sublime_DragSelection.gif)
-
 ## Zeilen ein-/ausrücken
-Mit <kbd>Tab</kbd> lassen sich mehrere ausgewählte Zeilen ausrücken. Mit <kbd>Shift</kbd> + <kbd>Tab</kbd> lassen sich mehrere ausgewählte Zeilen einrücken.
+Mit <kbd>Tab</kbd> lassen sich mehrere ausgewählte Zeilen einrücken. Mit <kbd>Shift</kbd> + <kbd>Tab</kbd> lassen sich mehrere ausgewählte Zeilen wieder einen Schritt ausrücken.
 
 ![Zeilen ausrücken und einrücken](images/Sublime_Indentation.gif)
 

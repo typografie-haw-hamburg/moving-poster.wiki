@@ -1,221 +1,172 @@
 ### B 2.1.1
 ```js
-// @includepath "~/Documents/;%USERPROFILE%Documents";
-// @include "basiljs/basil.js";
+// Zeichnet zwei gleiche Kreise mit Variablen
 
-// Zeichnet Kreise mit Variablen
+var x = 100;
+var dia = 40;
+
+function setup() {
+  createCanvas(600, 400);
+  background(255, 230, 205);
+
+  ellipse(x, 40, dia);
+  ellipse(x, 100, dia);
+}
 
 function draw() {
 
-  b.clear(b.doc());
-  b.units(b.MM);
-  b.noFill();
-
-  var xPos = 100;
-  var radius = 80;
-
-  b.ellipse(xPos, 0, radius, radius);
-  b.ellipse(xPos, 70, radius, radius);
-  b.ellipse(xPos, 140, radius, radius);
-
 }
-
-b.go();
 ```
 
 ### B 2.1.2
 ```js
-// @includepath "~/Documents/;%USERPROFILE%Documents";
-// @include "basiljs/basil.js";
+// Zeichnet zwei unterschiedliche Kreise mit Variablen
 
-// Rechnen mit Variablen zum Variieren der Kreise
+var x = 100;
+var y = 50;
+var dia = 40;
+
+function setup() {
+  createCanvas(600, 400);
+  background(255, 230, 205);
+
+  ellipse(x, y, dia);
+  ellipse(x + 150, y * 3, dia * 5);
+}
 
 function draw() {
 
-  b.clear(b.doc());
-  b.units(b.MM);
-  b.noFill();
-
-  var xPos = 100;
-  var yTop = 0;
-  var radius = 80;
-
-  b.ellipse(xPos, yTop, radius, radius);
-  b.ellipse(xPos, yTop + 70, radius, radius / 2);
-  b.ellipse(xPos, yTop + 140, radius, radius / 3);
-
 }
-
-b.go();
 ```
 
-### B 2.2
+### B 2.2.1
 ```js
-// @includepath "~/Documents/;%USERPROFILE%Documents";
-// @include "basiljs/basil.js";
+// Zeichnet zwei Kreise am unteren Seitenrand
 
-// Zeichnet Kreise am unteren rechten Seitenrand
+var x = 100;
+var dia = 40;
+
+function setup() {
+  createCanvas(600, 400);
+  background(255, 230, 205);
+
+  ellipse(x, 400, dia);
+  ellipse(x + 80, 400 - dia / 2, dia)
+}
 
 function draw() {
 
-  b.clear(b.doc());
-  b.units(b.MM);
-  b.noFill();
-
-  var radius = 40;
-  var xPos = b.width;
-  var yPos = b.height;
-
-  b.ellipse(xPos, yPos, radius, radius);
-  b.ellipse(xPos, yPos, radius * 2, radius * 2);
-  b.ellipse(xPos, yPos, radius * 3, radius * 3);
-
 }
-
-b.go();
 ```
 
-### B 2.3
+### B 2.2.2
 ```js
-// @includepath "~/Documents/;%USERPROFILE%Documents";
-// @include "basiljs/basil.js";
+// Zeichnet drei Kreise mit globalen Variablen
 
-// Zeichnet eine Zickzacklinie mit b.beginShape() und b.endShape()
+var x = 100;
+var dia = 40;
+
+function setup() {
+  createCanvas(600, 400);
+  background(255, 230, 205);
+
+  // unten
+  ellipse(x, height - dia/2, dia);
+
+  // unten Mitte
+  ellipse(width / 2, height - dia / 2, dia);
+
+  // Mitte Mitte
+  ellipse(width / 2, height / 2, dia);
+}
 
 function draw() {
 
-  b.clear(b.doc());
-  b.units(b.MM);
-  b.noFill();
-
-  var x1 = 40;
-  var x2 = 120;
-  var yTop = 0;
-
-  b.beginShape();
-    b.vertex(x1, yTop);
-    b.vertex(x2, yTop + 20);
-    b.vertex(x1, yTop + 40);
-    b.vertex(x2, yTop + 60);
-    b.vertex(x1, yTop + 80);
-    b.vertex(x2, yTop + 100);
-    b.vertex(x1, yTop + 120);
-  b.endShape();
-
 }
-
-b.go();
 ```
 
-### B 2.4.1
+### B 2.3.1
 ```js
-// @includepath "~/Documents/;%USERPROFILE%Documents";
-// @include "basiljs/basil.js";
+// Zeichnet Kreise im gleichen Abstand
 
-// Zeichnet versetzte Rechtecke
+var x = 100;
+var y = 50;
+var dia = 40;
+
+function setup() {
+  createCanvas(600, 400);
+  background(255, 230, 205);
+
+  ellipse(x, y, dia);
+  ellipse(x, y + 50, dia);
+  ellipse(x, y + 100, dia);
+  ellipse(x, y + 150, dia);
+}
 
 function draw() {
 
-  b.clear(b.doc());
-  b.units(b.MM);
-  b.noFill();
-
-  var size = 60;
-  var yPos = 0;
-
-  b.rect(0, yPos, size, size);
-  yPos++;
-  b.rect(0, yPos, size, size);
-  yPos++;
-  b.rect(0, yPos, size, size);
-  yPos++;
-  b.rect(0, yPos, size, size);
-  yPos++;
-  b.rect(0, yPos, size, size);
-
 }
-
-b.go();
 ```
 
-### B 2.4.2
+### B 2.3.2
 ```js
-// @includepath "~/Documents/;%USERPROFILE%Documents";
-// @include "basiljs/basil.js";
+// Zeichnet Kreise im gleichen Abstand
 
-// Zeichnet versetzte Rechtecke
+var x = 100;
+var y = 50;
+var dia = 40;
+
+function setup() {
+  createCanvas(600, 400);
+  background(255, 230, 205);
+
+  ellipse(x, y, dia);
+
+  y = y + 50;
+  ellipse(x, y, dia);
+
+  y = y + 50;
+  ellipse(x, y, dia);
+
+  y = y + 50;
+  ellipse(x, y, dia);
+}
 
 function draw() {
 
-  b.clear(b.doc());
-  b.units(b.MM);
-  b.noFill();
-
-  var size = 60;
-  var yPos = 0;
-  var step = size / 2;
-
-  b.rect(0, yPos, size, size);
-  yPos = yPos + step;
-  b.rect(0, yPos, size, size);
-  yPos = yPos + step;
-  b.rect(0, yPos, size, size);
-  yPos += step;
-  b.rect(0, yPos, size, size);
-  yPos += step;
-  b.rect(0, yPos, size, size);
-
 }
-
-b.go();
 ```
 
-### B 2.5.1
+### B 2.3.3
 ```js
-// @includepath "~/Documents/;%USERPROFILE%Documents";
-// @include "basiljs/basil.js";
+// Zeichnet Kreise im gleichen Abstand
 
-// Namen mit Strings ausgeben
+var x = 100;
+var y = 50;
+var dia = 40;
+var step = 50;
+
+function setup() {
+  createCanvas(600, 400);
+  background(255, 230, 205);
+
+  ellipse(x, y, dia);
+
+  y = y + step;
+  ellipse(x, y, dia);
+
+  y = y + step;
+  ellipse(x, y, dia);
+
+  y = y + step;
+  ellipse(x, y, dia);
+}
 
 function draw() {
 
-  b.clear(b.doc());
-  b.units(b.MM);
-  b.noFill();
-
-  var firstName = "Max";
-  var lastName = "Mustermann";
-
-  alert("Hi, my name is " + firstName + " " + lastName);
-
 }
-
-b.go();
-```
-
-### B 2.5.2
-```js
-// @includepath "~/Documents/;%USERPROFILE%Documents";
-// @include "basiljs/basil.js";
-
-// Seitenmaßen mit Strings ausgeben
-
-function draw() {
-
-  b.clear(b.doc());
-  b.units(b.MM);
-  b.noFill();
-
-  var width = b.round(b.width);
-  var height = b.round(b.height);
-
-  alert("Die Seite ist " + width + " mm breit und " + height + " mm hoch.");
-
-}
-
-b.go();
 ```
 
 <br>
 
-[<<&nbsp;&nbsp;&nbsp;Block 1 | Formen](Block-1-|-Formen) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Block 3 | Wiederholung&nbsp;&nbsp;&nbsp;>>](Block-3-|-Wiederholung)
+[<<&nbsp;&nbsp;&nbsp;Block 1 | Formen](Block-1-|-Formen) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Block 3 | Animation&nbsp;&nbsp;&nbsp;>>](Block-3-|-Animation)

@@ -93,4 +93,4 @@ b.go();
 
 <br>
 
-[<<&nbsp;&nbsp;&nbsp;Übung 5 | Arrays](Übung-5-|-Arrays) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 7 | Bilder&nbsp;&nbsp;&nbsp;>>](Übung-7-|-Bilder)
+[<<&nbsp;&nbsp;&nbsp;Übung 5 | Zufall](Übung-5-|-Zufall) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 7 | Text&nbsp;&nbsp;&nbsp;>>](Übung-7-|-Text)

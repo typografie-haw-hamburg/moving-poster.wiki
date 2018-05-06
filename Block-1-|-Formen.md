@@ -1,94 +1,103 @@
-### B 1.1
+### B 1.1.1
 ```js
-// @includepath "~/Documents/;%USERPROFILE%Documents";
-// @include "basiljs/basil.js";
+// Zeichnet einen Kreis und ein Rechteck
 
-// Zeichnet zwei Linien
+function setup() {
+  createCanvas(600, 400);
+
+  ellipse(100, 100, 50);
+  rect(100, 100, 50, 50);
+}
 
 function draw() {
 
-  b.clear(b.doc());
-  b.units(b.MM);
-
-  b.line(40, 10, 80, 100);
-  b.line(150, 80, 30, 200);
-
 }
-
-b.go();
 ```
 
-### B 1.2
+### B 1.1.2
 ```js
-// @includepath "~/Documents/;%USERPROFILE%Documents";
-// @include "basiljs/basil.js";
+// Zeichnet einen Kreis in einem Rechteck
 
-// Zeichnet ein Rechteck
+function setup() {
+  createCanvas(600, 400);
+  rectMode(CENTER);
+
+  rect(100, 100, 50, 50);
+  ellipse(100, 100, 50);
+}
 
 function draw() {
 
-  b.clear(b.doc());
-  b.units(b.MM);
-  b.noFill();
-
-  b.rect(40, 80, 100, 100);
-
 }
-
-b.go();
 ```
 
-### B 1.3
+### B 1.1.3
 ```js
-// @includepath "~/Documents/;%USERPROFILE%Documents";
-// @include "basiljs/basil.js";
+// Zeichnet einen Kreis in einem Rechteck und eine Linie von dem Mittelpunkt zur Ecke
 
-// Zeichnet zwei Rechtecke mit unterschiedlichen rectModes
+function setup() {
+  createCanvas(600, 400);
+  rectMode(CENTER);
+
+  rect(100, 100, 50, 50);
+  ellipse(100, 100, 50);
+  line(100, 100, 125, 125);
+}
 
 function draw() {
 
-  b.clear(b.doc());
-  b.units(b.MM);
-  b.noFill();
-
-  // green
-  b.stroke(0, 255, 0);
-  b.rect(80, 50, 100, 100);
-
-  // red
-  b.stroke(255, 0, 0);
-  b.rectMode(b.CENTER);
-  b.rect(80, 50, 100, 100);
 }
-
-b.go();
 ```
 
-### B 1.4
+### B 1.2.1
 ```js
-// @includepath "~/Documents/;%USERPROFILE%Documents";
-// @include "basiljs/basil.js";
+// Zeichnet verdächtige Kreise auf farbigem Hintergrund
 
-// Zeichnet farbige Ellipsen
+function setup() {
+  createCanvas(600, 400);
+  background(255, 230, 205);
+  rectMode(CENTER);
+
+  ellipse(100, 100, 80);
+  ellipse(250, 100, 80);
+
+  ellipse(100, 100, 15);
+  ellipse(250, 100, 15);
+}
 
 function draw() {
 
-  b.clear(b.doc());
-  b.units(b.MM);
-  b.noStroke();
+}
+```
 
-  b.fill(255, 236, 198);
-  b.ellipse(50, 100, 60, 60);
-  b.ellipse(120, 100, 60, 60);
+### B 1.2.2
+```js
+// Zeichnet noch verdächtigere Kreise auf farbigem Hintergrund
 
-  b.fill(210, 126, 106);
-  b.ellipse(50, 105, 10, 10);
-  b.ellipse(120, 105, 10, 10);
+function setup() {
+  createCanvas(600, 400);
+  background(255, 230, 205);
+  rectMode(CENTER);
 
+  // Brüste
+  noFill();
+  stroke(255, 170, 125);
+  strokeWeight(2);
+  ellipse(100, 100, 80);
+  ellipse(250, 100, 80);
+
+  // Nippel
+  noStroke();
+  fill(255, 170, 125);
+  ellipse(100, 100, 15);
+  ellipse(250, 100, 15);
 }
 
-b.go();
+function draw() {
+
+}
 ```
+
 
 <br>
 

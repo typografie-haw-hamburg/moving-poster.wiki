@@ -5,7 +5,7 @@
 [for-loop](#for-loop)<br>
 [if-else](#if-else)<br>
 [Arrays](#arrays)<br>
-[Eingabe / Ausgabe](#eingabe--ausgabe)
+[Objects](#objects)
 
 <br>
 

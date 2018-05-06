@@ -45,4 +45,4 @@ b.go();
 
 <br>
 
-[<<&nbsp;&nbsp;&nbsp;Übung 6 | Text](Übung-6-|-Text) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übersicht&nbsp;&nbsp;&nbsp;>>](Übungen)
+[<<&nbsp;&nbsp;&nbsp;Übung 6 | Loop](Übung-6-|-Loop) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übersicht&nbsp;&nbsp;&nbsp;>>](Übungen)

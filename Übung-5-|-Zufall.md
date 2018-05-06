@@ -131,4 +131,4 @@ b.go();
 
 <br>
 
-[<<&nbsp;&nbsp;&nbsp;Übung 4 | Zufall](Übung-4-|-Zufall) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 6 | Text&nbsp;&nbsp;&nbsp;>>](Übung-6-|-Text)
+[<<&nbsp;&nbsp;&nbsp;Übung 4 | Zufall](Übung-4-|-Zufall) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 6 | Loop&nbsp;&nbsp;&nbsp;>>](Übung-6-|-Loop)

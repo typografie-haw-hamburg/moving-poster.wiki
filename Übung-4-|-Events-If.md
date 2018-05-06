@@ -158,4 +158,4 @@ b.go();
 
 <br>
 
-[<<&nbsp;&nbsp;&nbsp;Übung 3 | Wiederholung](Übung-3-|-Wiederholung) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 5 | Arrays&nbsp;&nbsp;&nbsp;>>](Übung-5-|-Arrays)
+[<<&nbsp;&nbsp;&nbsp;Übung 3 | Animation](Übung-3-|-Animation) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 5 | Zufall&nbsp;&nbsp;&nbsp;>>](Übung-5-|-Zufall)
