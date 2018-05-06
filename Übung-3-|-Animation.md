@@ -1,5 +1,5 @@
 ### Ü 3.1 yourMoonLanding
-Ein kleiner Schritt für p5.js, ein großer Schritt für eure coding-skills: erweitert das Skript, das wir gerade zusammen geschrieben haben so, dass ihr ein paint-Programm habt!
+Ein kleiner Schritt für p5.js, ein großer Schritt für eure coding-skills: erweitert das Skript, in dem der Kreis dem Cursor folgt so, dass ihr ein paint-Programm habt!
 
 <br>
 
