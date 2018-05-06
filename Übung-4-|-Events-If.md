@@ -1,7 +1,7 @@
 ### Ü 4.1 yourDarkRoom
 Schreibt ein Skript, das in der Mitte eures schwarzen Fensters die weiße Kontur eines Quardats zeigt. Dieses Quadrat kann aber noch mehr: wenn ihr mit der Maus über dem Quadrat seid, soll es weiß gefärbt sein.  
 
-### Ü 4.2 yourRoom
+### Ü 4.2 yourLightRoom
 Erweitert euer Skript! Wenn nun mit der Maus in das Quadrat geklickt wird, wird der Hintergrund gelb: das Licht geht an!
 
 ### Ü 4.3 prosRoom
