@@ -1,8 +1,7 @@
-### Ü 1.1 b.tits
-Gerade haben wir wunderschöne Brüste gebaut. Konstruiert nun die Brüste eines Roboters und färbt sie nach euren Vorstellungen ein. Kleiner Tipp: sie sind auf jeden Fall eckig!
-
-### Ü 1.2 b.triangle
+### Ü 1.1 line + line + line = llliiinnneee
 Zeichnet ein Dreieck aus drei Linien. Achtet darauf, dass sich die Linien an den Ecken genau treffen.
+
+### Ü 1.2 OHWEIA
 
 <br>
 
@@ -10,9 +9,16 @@ Zeichnet ein Dreieck aus drei Linien. Achtet darauf, dass sich die Linien an den
 
 ### Ü 1.1
 ```js
-LIEBE DORO,
-HIER BITTE DEN CODE EINFÜGEN UND OBEN DIE ÜBUNGSTITEL UND -BESCHREIBUNGEN ANPASSEN.
-VIELEN DANK! :)
+function setup() {
+  createCanvas(600, 400);
+
+  line(200, 300, 100, 200);
+  line(100, 200, 500, 400);
+  line(500, 400, 200, 300);
+}
+
+function draw() {
+}
 ```
 
 ### Ü 1.2
