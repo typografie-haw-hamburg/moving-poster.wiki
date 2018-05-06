@@ -1,7 +1,7 @@
-### Ü 2.1 □ □
+### Ü 2.1 yourSquares
 Schreibt ein Skript, das zwei Rechtecke zeichnet. Dabei ist eins doppelt so groß wie das andere. Das geht besonders gut, wenn ihr dafür Variablen verwendet.
 
-### Ü 2.2 □
+### Ü 2.2 yourCentredSquare
 Schreibt ein Skript, das in der Mitte der Seite ein Quadrat zeichnet.
 
 <br>
