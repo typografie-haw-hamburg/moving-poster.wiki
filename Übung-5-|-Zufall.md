@@ -1,8 +1,8 @@
 ### Ü 5.1 yourColoredCircles
-Schreibt ein Skript, in dem Kreise gezeichnet werden. Durch einen Mausklick werden die Kreise in einer anderen, zufällig ausgewürfelten Farbe gezeichnet.
+Schreibt ein Skript, in dem permanent Kreise an zufälliger Position zum Canvas hinzugefügt werden. Durch einen Mausklick werden die Kreise in einer anderen, zufällig ausgewürfelten Farbe weitergezeichnet.
 
 ### Ü 5.2 yourColoredMappedCircles
-Erweitert euer Skript nun so, dass die Größe der Kreise, die gezeichnet werden, von der Mausposition abhängt.
+Erweitert euer Skript nun so, dass die Größe der Kreise, die gezeichnet werden, von der Mausposition abhängt (z.B. Maus ist rechts -> Kreise werden größer gezeichnet)
 
 <br>
 

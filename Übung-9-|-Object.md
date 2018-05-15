@@ -1,7 +1,7 @@
-### Ü 9.1 yourFirstFinale
-Öffnet das letzte Skript, in dem Kreise an zufälligen Positionen gezeichnet werden und sich dabei jeder Kreis anders bewegt. Da jeder Kreis als Objekt gespeichert ist, können wir die Eigenschaften der Kreise immer noch verändern! Erweitert das Skript nun so, dass alle Kreise ihre Größe abhängig von der Mausposition verändern!
+### Ü 9.1 yourPetiteFinale
+Öffnet das letzte Skript, in dem Kreise an zufälligen Positionen gezeichnet werden und sich dabei jeder Kreis anders bewegt. Da jeder Kreis als Objekt gespeichert ist, können wir die Eigenschaften der Kreise immer noch verändern! Erweitert das Skript nun so, dass sich die Größe der Kreise an die Mausposition anpasst (z.B. Maus links -> kleine Kreise).
 
-### Ü 9.2 yourGrandFinale
+### Ü 9.2 yourGrandeFinale
 Es geht noch weiter: immer, wenn ein Kreis den Seitenrand berührt, soll er seine Farbe verändern!
 
 <br>
@@ -10,7 +10,7 @@ Es geht noch weiter: immer, wenn ein Kreis den Seitenrand berührt, soll er sein
 
 ### Ü 9.1
 ```js
-var count = 50;
+var count = 20;
 var myCircles = [];
 
 function setup() {
@@ -21,8 +21,8 @@ function setup() {
       x: random(0, width),
       y: random(0, height),
       dia: random(10, 50),
-      speedX: random(-10, 10),
-      speedY: random(-10, 10),
+      speedX: random(-5, 5),
+      speedY: random(-5, 5)
     }
 
     myCircles.push(newCircle);
@@ -54,8 +54,51 @@ function draw() {
 
 ### Ü 9.2
 ```js
-LIEBER TIMO,
-DAS SIEHT SCHON ALLES SUPER AUS. ABER BEI DER LETZTEN ÜBUNG...BEI DER LETZTEN ÜBUNG, DA VERRENGT SICH WIEDER MEIN HIRN. HIIIIIIIIILFEEEEE :)
+var count = 20;
+var myCircles = [];
+
+function setup() {
+  createCanvas(600, 400);
+
+  for (var i = 0; i < count; i++) {
+    var newCircle = {
+      x: random(0, width),
+      y: random(0, height),
+      dia: random(10, 50),
+      speedX: random(-5, 5),
+      speedY: random(-5, 5),
+      color: color(255, 0, 0)
+    }
+
+    myCircles.push(newCircle);
+  }
+}
+
+function draw() {
+  background(255, 230, 205);
+
+  var diaMultiply = map(mouseX, 0, width, 0.25, 2);
+
+  for (var i = 0; i < myCircles.length; i++) {
+
+    var circle = myCircles[i];
+
+    fill(circle.color);
+    ellipse(circle.x, circle.y, circle.dia * diaMultiply);
+    circle.x = circle.x + circle.speedX;
+    circle.y = circle.y + circle.speedY;
+
+    if(circle.x > width || circle.x < 0) {
+      circle.color = color(random(255), random(255), random(255));
+      circle.speedX = circle.speedX * -1;
+    }
+
+    if(circle.y > height || circle.y < 0) {
+      circle.color = color(random(255), random(255), random(255));
+      circle.speedY = circle.speedY * -1;
+    }
+  }
+}
 ```
 
 <br>

@@ -10,18 +10,13 @@ Schreibt ein Skript, das in der Mitte der Seite ein Quadrat zeichnet.
 
 ### Ü 2.1
 ```js
-var xOne = 200;
-var yOne = 100;
-var xTwo = 400;
-var yTwo = 200;
-
 var side = 40;
 
 function setup() {
   createCanvas(600, 400);
 
-  rect(xOne, yOne, side, side);
-  rect(xTwo, yTwo, side*2, side*2);
+  rect(200, 100, side, side);
+  rect(400, 200, side * 2, side * 2);
 }
 
 function draw() {
@@ -35,7 +30,13 @@ var side = 40;
 function setup() {
   createCanvas(600, 400);
 
-  rect(width/2, height/2, side, side);
+  background(0);
+  stroke(255);
+  noFill();
+
+  rectMode(CENTER);
+
+  rect(width / 2, height / 2, side, side);
 }
 
 function draw() {
