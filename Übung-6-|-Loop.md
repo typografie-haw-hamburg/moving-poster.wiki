@@ -1,7 +1,7 @@
 ### Ü 6.1 yourHypnosis
 for for for...for you! Schreibt einen for-Loop, der 15 Kreise mit schwarzer, dicker Kontur übereinander in die Mitte eurer Seite zeichnet. Die Kreise sollen nicht gleich groß sein, sondern mit jeder Wiederholung größer werden. Startet heirbei mit einem Radius, der nicht allzu groß ist. Am Ende sollen die Abstände der Kreise zueinander in etwa so dick wie die Kontur der Kreise sein, sodass ein regelmäßiger Wechsel zwischen schwarz und weiß entsteht (siehe Bild).
 
-![Hypnosis](wiki/images/exercise_hypnosis.png)
+![Hypnosis](images/exercise_hypnosis.png)
 
 ### Ü 6.2 yourMoiré
 Erweitert nun euer Skript mit einem zweiten for-loop, der die gleichen Kreise zeichnet, nur sollen diese Kreise nicht in der Mitte stehen, sondern an der Mausposition. Zeichnet alle Kreise im Script ohne Füllung.
