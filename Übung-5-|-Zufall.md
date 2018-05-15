@@ -42,7 +42,7 @@ function draw() {
 
   dia = map(mouseX, 0, width, 5, 60);
 
-  ellipse(xRandom, yRandom, dia)
+  ellipse(xRandom, yRandom, dia);
 }
 
 function mousePressed() {
