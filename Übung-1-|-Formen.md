@@ -10,8 +10,8 @@ triangle(x1, y1, x2, y2, x3, y3);
 könnt ihr Dreiecke zeichnen und diese einfärben. Baut eine Eiswaffel und füllt sie mit Eis! Schoki, Vanille oder Erdbeere – heute geht alles auf uns!
 
 <br>
-<!--
-## Lösungen
+
+<!-- ## Lösungen
 
 ### Ü 1.1
 ```js
@@ -53,7 +53,7 @@ function setup() {
 function draw() {
 }
 
-```
-<br> -->
+``` -->
+<br>
 
 [<<&nbsp;&nbsp;&nbsp;Übersicht](Übungen) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 2 | Variablen&nbsp;&nbsp;&nbsp;>>](Übung-2-|-Variablen)
