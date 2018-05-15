@@ -39,6 +39,7 @@ function setup() {
   fill(255, 245, 130);
   ellipse(280, 160, 90);
 
+  // waffel
   fill(200, 155, 70);
   triangle(200, 200, 300, 200, 250, 350);
 }
