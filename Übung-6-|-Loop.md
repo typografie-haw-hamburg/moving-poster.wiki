@@ -4,7 +4,7 @@ for for for...for you! Schreibt einen for-Loop, der 15 Kreise mit schwarzer, dic
 ![Hypnosis](images/exercise_hypnosis.png)
 
 ### Ü 6.2 yourMoiré
-Erweitert nun euer Skript mit einem zweiten for-loop, der die gleichen Kreise zeichnet, nur sollen diese Kreise nicht in der Mitte stehen, sondern an der Mausposition. Zeichnet alle Kreise im Script ohne Füllung.
+Erweitert nun euer Skript mit einem zweiten for-Loop, der die gleichen Kreise zeichnet, nur sollen diese Kreise nicht in der Mitte stehen, sondern an der Mausposition. Zeichnet alle Kreise im Script ohne Füllung.
 Wenn ihr das geschafft habt, voilà: le moiré!
 <br>
 
