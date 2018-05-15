@@ -2,12 +2,12 @@
 Zeichnet ein Dreieck aus drei Linien. Achtet darauf, dass sich die Linien an den Ecken genau treffen.
 
 ### Ü 1.2 yourIceCream
-Schon ins Schwitzen gekommen? Wie wäre es mit einer Tüte Eis? 
-Mit der p5.js-Funktion 
+Schon ins Schwitzen gekommen? Wie wäre es mit einer Tüte Eis?
+Mit der p5.js-Funktion
 ```js
 triangle(x1, y1, x2, y2, x3, y3);
-``` 
-könnt ihr Dreiecke zeichnen und diese einfärben. Baut eine Eiswaffeln und füllt sie mit Eis! Schoki, Vanille oder Erdbeere – heute geht alles auf uns!
+```
+könnt ihr Dreiecke zeichnen und diese einfärben. Baut eine Eiswaffel und füllt sie mit Eis! Schoki, Vanille oder Erdbeere – heute geht alles auf uns!
 
 <br>
 

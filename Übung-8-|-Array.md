@@ -1,5 +1,5 @@
 ### Ü 8.1 yourColoredNames
-Öffnet das Skript, in dem ein Name aus dem Array zufällig ausgewählt und auf die Seite geschrieben wird (B 8.3.1). Erweitet das Skript mit einem Array, in dem ihr fünf unterschiedliche Farben speichert. Der zufällige Name soll nun in einer dieser fünf Farben geschrieben werden. Welche es ist, bleibt auch wieder dem Zufall überlassen.
+Öffnet das Skript, in dem ein Name aus dem Array zufällig ausgewählt und auf die Seite geschrieben wird ([B 8.3.1](https://github.com/typografie-haw-hamburg/moving-poster/wiki/Block-8-%7C-Array#b-831)). Erweitet das Skript mit einem Array, in dem ihr fünf unterschiedliche Farben speichert. Der zufällige Name soll nun in einer dieser fünf Farben geschrieben werden. Welche es ist, bleibt auch wieder dem Zufall überlassen.
 
 <br>
 
