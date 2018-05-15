@@ -9,7 +9,7 @@ Bis jetzt alles kinderleicht? Dann habt ihr vielleicht eine Idee, wie man den Co
 
 <br>
 
-## Lösungen
+<!-- ## Lösungen
 
 ### Ü 4.1
 ```js
@@ -136,7 +136,7 @@ function mousePressed() {
 
   }
 }
-```
+``` -->
 
 
 <br>

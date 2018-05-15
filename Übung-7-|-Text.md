@@ -6,7 +6,7 @@ Nun soll die Gradzahl der Rotation von der Mausposition abhängig sein. Ist der 
 
 <br>
 
-## Lösungen
+<!-- ## Lösungen
 
 ### Ü 7.1
 ```js
@@ -63,7 +63,7 @@ function draw() {
     text("SONNE", 100, 0);
   }
 }
-```
+``` -->
 
 <br>
 

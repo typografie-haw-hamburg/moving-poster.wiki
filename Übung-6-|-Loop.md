@@ -8,7 +8,7 @@ Erweitert nun euer Skript mit einem zweiten for-Loop, der die gleichen Kreise ze
 Wenn ihr das geschafft habt, voilà: le moiré!
 <br>
 
-## Lösungen
+<!-- ## Lösungen
 
 ### Ü 6.1
 ```js
@@ -52,7 +52,7 @@ function draw() {
     ellipse(mouseX, mouseY, 20 + i * 20);
   }
 }
-```
+``` -->
 
 <br>
 

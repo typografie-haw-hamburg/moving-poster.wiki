@@ -6,7 +6,7 @@ Es geht noch weiter: immer, wenn ein Kreis den Seitenrand berührt, soll er sein
 
 <br>
 
-## Lösungen
+<!-- ## Lösungen
 
 ### Ü 9.1
 ```js
@@ -99,7 +99,7 @@ function draw() {
     }
   }
 }
-```
+``` -->
 
 <br>
 

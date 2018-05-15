@@ -6,7 +6,7 @@ Erweitert euer Skript nun so, dass die Größe der Kreise, die gezeichnet werden
 
 <br>
 
-## Lösungen
+<!-- ## Lösungen
 
 ### Ü 5.1
 ```js
@@ -48,7 +48,7 @@ function draw() {
 function mousePressed() {
   fill(random(255), random(255), random(255));
 }
-```
+``` -->
 
 
 
