@@ -5,7 +5,7 @@ Ein kleiner Schritt für p5.js, ein großer Schritt für eure Coding Skills: erw
 Erweitert das Skript so, dass ihr nicht nur einen Strich an Kreisen zeichnet, sondern gleichzeitig zwei oder mehr. Die Kreise müssen nicht übereinander liegen, sie können verschoben zum Originalkreis oder sogar in andere Richtungen verlaufen.
 <br>
 
-<!-- ## Lösungen
+## Lösungen
 
 ### Ü 3.1
 ```js
@@ -40,7 +40,7 @@ function draw() {
   fill(0, 0, 255);
   ellipse(width - mouseX, height - mouseY, dia);
 }
-``` -->
+```
 
 
 <br>

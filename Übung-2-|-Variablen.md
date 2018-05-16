@@ -6,7 +6,7 @@ Schreibt ein Skript, das in der Mitte der Seite ein Quadrat zeichnet.
 
 <br>
 
-<!--
+
 ## Lösungen
 
 ### Ü 2.1
@@ -42,7 +42,7 @@ function setup() {
 
 function draw() {
 }
-``` -->
+```
 
 <br>
 
