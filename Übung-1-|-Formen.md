@@ -11,7 +11,7 @@ könnt ihr Dreiecke zeichnen und diese einfärben. Baut eine Eiswaffel und füll
 
 <br>
 
-<!-- ## Lösungen
+## Lösungen
 
 ### Ü 1.1
 ```js
@@ -53,7 +53,7 @@ function setup() {
 function draw() {
 }
 
-``` -->
+```
 <br>
 
 [<<&nbsp;&nbsp;&nbsp;Übersicht](Übungen) &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; [Übung 2 | Variablen&nbsp;&nbsp;&nbsp;>>](Übung-2-|-Variablen)
