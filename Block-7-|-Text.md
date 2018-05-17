@@ -158,22 +158,28 @@ function draw() {
 function setup() {
   // general settings
   createCanvas(600,400);
-  angleMode(DEGREES);
   background(255, 0, 0, 20);
-  fill(255, 0, 0);
 
   //text settings
-  textSize(40);
-  textAlign(CENTER);
-  textFont("Georgia");
+  textSize(100);
+  textAlign(CENTER, CENTER);
+  textFont("Helvetica");
+  textStyle(BOLD);
 
-  translate(width / 2, height / 2);
-  scale(0.5, 3);
-  text("eins", 0, 0);
-  text("zwei", 100, 0);
+  // start position
+  translate(width / 2 + 30, height / 2 - 30);
 
-  resetMatrix();
-  text("drei", 200, 100);
+  for (var i = 0; i < 20; i++) {
+
+    if(i % 2 === 0) {
+      fill(0);
+    } else {
+      fill(255);
+    }
+
+    translate(-3, 3);
+    text("POSTER", 0, 0);
+  }
 }
 
 function draw() {
