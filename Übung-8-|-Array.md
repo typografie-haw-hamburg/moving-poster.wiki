@@ -3,7 +3,7 @@
 
 <br>
 
-<!-- ## Lösungen
+## Lösungen
 
 ### Ü 8.1
 ```js
@@ -26,7 +26,7 @@ function setup() {
 
 function draw() {
 }
-``` -->
+```
 
 
 <br>
